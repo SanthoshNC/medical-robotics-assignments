@@ -22,4 +22,4 @@
 
 # 7 Linkedin Post
 > Submit the LinkedIn post URL
-> [LinkedIn post URL]
+> [LinkedIn post URL]:https://www.linkedin.com/posts/hardhik-v-bb55bb290_ksrct1994-medicalrobotics-alinmedicine-activity-7436068411769593856-ZAwA?utm_source=share&utm_medium=member_android&rcm=ACoAAEaRh_kB4AM9UE9XrtyNrV0gNepkvEYr3u0
