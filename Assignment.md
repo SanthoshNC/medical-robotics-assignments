@@ -22,4 +22,4 @@
 
 # 7 Linkedin Post
 > Submit the LinkedIn post URL
-> [LinkedIn post URL]
+> [LinkedIn post URL]https://www.linkedin.com/posts/activity-7436081383346774016-0tLL?utm_source=share&utm_medium=member_android&rcm=ACoAAD2H91ABm7D2KWJDfNtR3SxbZb-RcNJC-E8
