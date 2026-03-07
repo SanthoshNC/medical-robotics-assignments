@@ -20,4 +20,4 @@
 
 # 7 Linkedin Post
 > Submit the LinkedIn post URL
-> [LinkedIn post URL]
+> [LinkedIn post URL]https://www.linkedin.com/posts/arshiyanasirin-m_greatexperience-medicalrobotics-activity-7436046490936045569-Pc0O?utm_source=share&utm_medium=member_android&rcm=ACoAAEbZPXMBSB3m07yG7irG12kjraWkeqDqHTM
