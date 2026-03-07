@@ -22,4 +22,4 @@
 
 # 7 Linkedin Post
 > Submit the LinkedIn post URL
-> [LinkedIn post URL]
+> https://www.linkedin.com/posts/divya-prabha-shree-n-s_medicalrobotics-roboticssimulation-smarthealthcare-activity-7436072387529437187-Bscc?utm_source=share&utm_medium=member_android&rcm=ACoAAEbqW2wBJguahs5QgVKcp92BkCoTOd2yN1Q
