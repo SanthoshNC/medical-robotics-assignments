@@ -22,4 +22,4 @@
 
 # 7 Linkedin Post
 > Submit the LinkedIn post URL
-> [LinkedIn post URL]
+> [LinkedIn post URL](https://www.linkedin.com/posts/dharsini-jayaprakash-a23b7a2a2_medicalrobotics-artificialintelligence-healthcareinnovation-activity-7435739485138563072-OD1i?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEkk5DsBcJRegvPEmebuAGp_UMUfS-9LzRg)
