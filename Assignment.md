@@ -18,5 +18,5 @@
 > Pls upload the Video in Google form link
 
 # 7 Linkedin Post
-> Submit the LinkedIn post URL
+> https://www.linkedin.com/posts/hari-karthick-p-a0076a2a0_medicalrobotics-aiinhealthcare-robotics-activity-7436083097709875200-OB3J?utm_source=share&utm_medium=member_android&rcm=ACoAAEi6QyABkytJPrwhZVAOvZqJOG9xAijsTyE
 > [LinkedIn post URL]
