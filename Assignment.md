@@ -1,25 +1,22 @@
 # Assignment Submissions
 
 # 1 Research Paper Presentation
-> Pls upload the PDF in Google form link
+> UPLOADED
 
 # 2 Case Study Documentation
-> Submit the Notion page link as the final submission
-> [Notion page link]
+https://deeply-anchovy-cea.notion.site/Case-Study-Da-Vinci-Surgical-System-3195ce5073d78079b4dada8ed718af4e
 
 # 3 Poster Presentation
-> Pls upload the Poster in Google form link
+UPLOADED
 
 # 4 Project Report
-> Pls upload the Project Report PDF in Google form link
+UPLOADED
 
 # 5 Project Report in Claude Artifact
-> Submit the Claude Artifact URL link
-> [Claude Artifact URL link]
+https://claude.ai/public/artifacts/54d03e3c-e868-4c56-9f09-ff1839e0f3f0
 
 # 6 Project Explanation Video
-> Pls upload the Video in Google form link
+UPLOADED
 
 # 7 Linkedin Post
-> Submit the LinkedIn post URL
-> [LinkedIn post URL]
+https://www.linkedin.com/posts/mahasri-v-a04546292_medicalrobotics-robotics-aiinhealthcare-ugcPost-7436270765576036352-eyw2?utm_source=share&utm_medium=member_android&rcm=ACoAAEbqTiQBpajs-Qkm4Ms5F0J-igcXCNO7TV8
